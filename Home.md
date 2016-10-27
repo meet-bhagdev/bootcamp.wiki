@@ -49,6 +49,8 @@ Edit your settings.py file with your database information
          },
     }
 
+Then run the database migration
+
     python manage.py migrate
 
 ### 6 Run
