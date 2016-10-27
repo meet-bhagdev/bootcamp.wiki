@@ -10,7 +10,7 @@ https://docs.djangoproject.com/en/1.9/intro/install/
 
 Via https
 
-    git clone https://github.com/vitorfs/bootcamp.git
+    https://github.com/meet-bhagdev/bootcamp.git
 
 or via ssh
 
@@ -28,14 +28,27 @@ As the project uses **[python-decouple][0]** you will need to create a file name
 
     DEBUG=True
     SECRET_KEY='mys3cr3tk3y'
-    DATABASE_URL='postgres://u_bootcamp:p4ssw0rd@localhost:5432/bootcamp'
 
-**Note:** You can use Django methods to create a new SECRET_KEY https://github.com/django/django/blob/master/django/core/management/commands/startproject.py
-
-**Note 2:** To use sqlite on development environment you can change the DATABASE_URL to something like 'sqlite:////Users/vitorfs/Development/bootcamp/db.sqlite3
 
 ### 5 Syncdb
- 
+
+Edit your settings.py file with your database information
+
+    DATABASES = {
+        'default': {
+             'ENGINE': 'sql_server.pyodbc',
+             'NAME': 'django',
+             'USER': 'sa',
+             'PASSWORD': 'avengersA1',
+             'HOST': '10.211.55.27',
+             'PORT': '1433',
+
+             'OPTIONS': {
+                  'driver': 'ODBC Driver 13 for SQL Server',
+             },
+         },
+    }
+
     python manage.py migrate
 
 ### 6 Run
