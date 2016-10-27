@@ -12,10 +12,6 @@ Via https
 
     https://github.com/meet-bhagdev/bootcamp.git
 
-or via ssh
-
-    git clone git@github.com:vitorfs/bootcamp.git
-
 ### 3 Install dependencies
 On the project root there is a requirements.pip file. Make sure you install all the required dependencies before running Bootcamp
 
