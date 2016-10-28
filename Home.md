@@ -35,7 +35,7 @@ Edit your settings.py file with your database information
              'ENGINE': 'sql_server.pyodbc',
              'NAME': 'django',
              'USER': 'sa',
-             'PASSWORD': 'avengersA1',
+             'PASSWORD': 'sqlpassdemo',
              'HOST': '10.211.55.27',
              'PORT': '1433',
 
