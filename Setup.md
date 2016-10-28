@@ -19,14 +19,8 @@ On the project root there is a requirements.pip file. Make sure you install all 
 
 **Note:** If you are having problems with Pillow installation please take a look on a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
 
-### 4 Python Decouple
-As the project uses **[python-decouple][0]** you will need to create a file named **.env** on the root of the project with three values, as following:
 
-    DEBUG=True
-    SECRET_KEY='mys3cr3tk3y'
-
-
-### 5 Syncdb
+### 4 Syncdb
 
 Edit your settings.py file with your database information
 
